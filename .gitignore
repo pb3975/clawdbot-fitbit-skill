@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Lockfiles (optional - some prefer to commit these)
+bun.lock
+package-lock.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dev artifacts
+*.log
+coverage/
+
+# Internal review docs (not needed for public repo)
+PLAN.md
+REVIEW.md
+CODE_REVIEW.md
