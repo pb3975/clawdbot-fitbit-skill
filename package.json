@@ -1,6 +1,6 @@
 {
   "name": "clawdbot-fitbit-skill",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Clawdbot skill for accessing Fitbit health data (activity, heart rate, steps)",
   "type": "module",
   "bin": {
