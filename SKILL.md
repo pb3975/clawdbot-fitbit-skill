@@ -12,7 +12,7 @@ Retrieve health and fitness data from Fitbit's Web API.
 
 1. Register an app at https://dev.fitbit.com/apps
    - OAuth 2.0 Application Type: **Personal**
-   - Callback URL: `http://localhost:18787/callback`
+   - Callback URL: `http://127.0.0.1:18787/callback`
 2. Run `fitbit configure` and enter your Client ID
 3. Run `fitbit login` to authorize
 

@@ -28,8 +28,8 @@ jobs:
       - run: npm install
       - run: npm run lint
       - run: npm run build
-      # The repo has no test suite. Check that the built command starts, and
-      # that the dev script does too (it is the only user of esbuild, via tsx).
+      - run: npm test
+      # Check that the built command starts, and that the dev script does too.
       - name: Smoke test
         run: |
           node dist/cli.js --help
