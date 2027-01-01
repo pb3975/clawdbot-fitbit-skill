@@ -11,7 +11,7 @@ export function getTokensPath(): string {
 }
 
 export async function ensureTokensDir(): Promise<void> {
-  await fs.mkdir(CONFIG_DIR, { recursive: true });
+  await fs.mkdir(CONFIG_DIR, { recursive: true, mode: 0o700 });
 }
 
 export async function readTokens(): Promise<TokenData | null> {
@@ -29,9 +29,14 @@ export async function readTokens(): Promise<TokenData | null> {
 export async function writeTokens(tokens: TokenData): Promise<void> {
   await ensureTokensDir();
   const tempPath = `${TOKENS_PATH}.tmp`;
-  await fs.writeFile(tempPath, JSON.stringify(tokens, null, 2), "utf8");
+  // `mode` applies only when the file is created, so remove any leftover first.
+  await fs.rm(tempPath, { force: true });
+  await fs.writeFile(tempPath, JSON.stringify(tokens, null, 2), {
+    encoding: "utf8",
+    mode: 0o600,
+    flag: "wx",
+  });
   await fs.rename(tempPath, TOKENS_PATH);
-  await fs.chmod(TOKENS_PATH, 0o600);
 }
 
 export async function clearTokens(): Promise<void> {

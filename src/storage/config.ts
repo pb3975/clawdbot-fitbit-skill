@@ -11,7 +11,7 @@ export function getConfigPath(): string {
 }
 
 export async function ensureConfigDir(): Promise<void> {
-  await fs.mkdir(CONFIG_DIR, { recursive: true });
+  await fs.mkdir(CONFIG_DIR, { recursive: true, mode: 0o700 });
 }
 
 export async function readConfig(): Promise<ConfigData | null> {

@@ -47,7 +47,7 @@ npm install -g clawdbot-fitbit-skill
    - Go to [dev.fitbit.com/apps](https://dev.fitbit.com/apps)
    - Register a new app with:
      - **OAuth 2.0 Application Type:** Personal
-     - **Callback URL:** `http://localhost:18787/callback`
+     - **Callback URL:** `http://127.0.0.1:18787/callback`
 
 2. **Configure**
    ```bash
