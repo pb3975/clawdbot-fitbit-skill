@@ -1,5 +1,10 @@
 # 💪 Fitbit Skill for Clawdbot
 
+> **This tool no longer works.** Google turned off the Fitbit Web API on November 2, 2026 ([details](https://developers.google.com/health/about)).
+> This repo is archived and not maintained. For a replacement, look at the [Google Health API](https://developers.google.com/health/about).
+>
+> The rest of this README is kept for reference.
+
 A [Clawdbot](https://github.com/clawdbot/clawdbot) skill that provides CLI access to Fitbit health data. Enables your AI agent to answer questions about your activity, heart rate, and fitness metrics.
 
 ## What is Clawdbot?

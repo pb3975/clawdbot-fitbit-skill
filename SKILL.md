@@ -6,6 +6,9 @@ metadata: {"clawdbot":{"emoji":"💪","requires":{"bins":["fitbit"]}}}
 
 # Fitbit CLI
 
+> **This tool no longer works.** Google turned off the Fitbit Web API on November 2, 2026 ([details](https://developers.google.com/health/about)).
+> This repo is archived and not maintained. For a replacement, look at the [Google Health API](https://developers.google.com/health/about).
+
 Retrieve health and fitness data from Fitbit's Web API.
 
 ## Setup
